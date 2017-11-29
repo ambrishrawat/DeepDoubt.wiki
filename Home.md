@@ -4,9 +4,6 @@
 * Weight Uncertainty in Neural Networks
 * Multiplicative Normalizing Flows for Variational Bayesian Neural Networks
 
-### Gaussian Processes
-* Deep Neural Network as Gaussian Processes
-
 ### Matrix Gaussian Posteriors
 * Structured and Efficient Variational Deep Learning with Matrix Gaussian Posteriors
 * Learning Structured Weight Uncertainty in Bayesian Neural Networks
@@ -17,6 +14,11 @@
 
 ### Hypernetworks
 * [Bayesian Hypernetworks](bayesian-hypernetworks)
+
+## Gaussian Processes
+* Deep Neural Network as Gaussian Processes
+* Stochastic Variational Deep Kernel Learning
+
 
 ## Assumed Density Filtering
 * Expectation Backpropagation: Parameter-Free Training of Multilayer Neural Networks with Continuous or Discrete Weights
