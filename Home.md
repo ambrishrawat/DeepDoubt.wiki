@@ -1,6 +1,9 @@
 # Related Works
 
 ## Variational Inference
+
+* Variational Inference using Implicit Distributions
+* Variational Inference with Normalizing Flows
 * Weight Uncertainty in Neural Networks
 * Multiplicative Normalizing Flows for Variational Bayesian Neural Networks
 
