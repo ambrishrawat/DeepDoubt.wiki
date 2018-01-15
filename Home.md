@@ -35,4 +35,5 @@
 * A Scalable Laplace Approximation for Neural Networks
 * Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles
 
-
+# For Adversarial Robustness
+* Detecting Adversarial Samples from Artifacts
